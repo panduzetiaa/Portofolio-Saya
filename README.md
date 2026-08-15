@@ -57,7 +57,29 @@ Beberapa bagian diisi berdasarkan asumsi wajar — silakan periksa dan ubah:
 
 ## Deploy
 
-Situs ini statis, jadi bisa langsung di-host di:
+Situs ini statis murni, semua path bersifat relatif, jadi aman di-host di root domain
+maupun di sub-path (`username.github.io/nama-repo/`).
 
-- **GitHub Pages** — push ke repo, aktifkan Pages dari branch `main`
-- **Netlify / Vercel** — drag & drop folder ini
+### GitHub Pages
+
+Folder ini sudah menjadi repo git tersendiri dengan branch `main`. Yang tersisa:
+
+```bash
+# 1. Buat repo kosong di github.com (tanpa README/gitignore), lalu:
+git remote add origin https://github.com/<username>/<nama-repo>.git
+git push -u origin main
+```
+
+Setelah itu buka **Settings → Pages** di repo tersebut, pilih
+*Source: Deploy from a branch* → branch `main` → folder `/ (root)` → **Save**.
+Situs terbit di `https://<username>.github.io/<nama-repo>/` dalam 1–2 menit.
+
+Catatan: repo harus **public** bila akun Anda bukan GitHub Pro — Pages untuk repo
+privat hanya tersedia di paket berbayar.
+
+### Netlify / Vercel
+
+Drag & drop folder ini ke dashboard Netlify, atau import repo-nya di Vercel
+(framework preset: *Other*, tanpa build command, output directory `.`).
+
+File `.nojekyll` disertakan agar GitHub Pages tidak memproses situs lewat Jekyll.
