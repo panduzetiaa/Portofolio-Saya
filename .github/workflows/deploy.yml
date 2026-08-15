@@ -25,10 +25,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # enablement: true mengaktifkan GitHub Pages bila belum aktif
+      # Pages diaktifkan manual lewat Settings (Source: GitHub Actions),
+      # jadi step ini cukup membaca konfigurasinya
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       # Situs statis: unggah seluruh isi repo apa adanya
       - uses: actions/upload-pages-artifact@v3
