@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies (kalau nanti pakai tooling)
+node_modules/
+
+# Log & file sementara
+*.log
+.cache/
