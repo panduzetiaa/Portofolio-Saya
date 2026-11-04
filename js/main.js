@@ -149,12 +149,12 @@
     triggers.forEach(function (t) { t.run(t.el); });
   }
 
-  /* ---------- Efek mengetik pada hero ---------- */
+/* ---------- Efek mengetik pada hero ---------- */
   var typed = document.getElementById('typed');
   var words = [
     'Front-End Developer',
-    'UI/UX Designer',
-    'SketchUp Plugin Developer',
+    'Software Engineer',
+    'Back-End Developer',
     'AI Engineer & Researcher'
   ];
 
